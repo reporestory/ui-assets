@@ -12,7 +12,7 @@
         version: "2.0.0",
 
         // Ganti dengan URL endpoint tracking milik Anda
-        endpoint: "https://YOUR-TRACKING-ENDPOINT/collect"
+        endpoint: "https://track.mininami.site/collect"
     };
 
     var GUARD = "__MINITOTO_PROTECTION_V2__";
